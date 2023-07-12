@@ -70,7 +70,7 @@ Servers sometimes take a while to load, especially if hundreds of people request
 
 If you have successfully registered for Quantum Explorers and encounter this error in your Lab environment, simply click `Dismiss`. You can navigate to the file directly through your Lab file browser by going to the `quantum-explorers` folder, and then the `2023` folder.
 
-<img width="150" alt="IBM Quantum Lab File Browser" src="https://github.com/qiskit-community/quantum-explorers/assets/14252649/4999d830-3479-442c-9a5c-2ca6a22a2e35">
+<img width="350" alt="IBM Quantum Lab File Browser" src="https://github.com/qiskit-community/quantum-explorers/assets/14252649/4999d830-3479-442c-9a5c-2ca6a22a2e35">
 
 
 ## I encountered this error Failed: 400 Client Error: / Failed: 401 Client Error: Unauthorized for url:
