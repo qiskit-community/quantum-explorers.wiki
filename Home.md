@@ -37,6 +37,7 @@ Please try the following to troubleshoot login issues:
 - Ensure you are are logging in with the IBMid option i.e., not using the Single Sign-on from Google account, GitHub account, etc.)
 - Change your VPN settings or switch off your VPN if you are using one.
 - Try different browsers, and use desktop not mobile. Avoid using Safari. 
+- Where possible, create an IBMid with an email address associated with your affiliation. Eg. university email address if you are affiliated with a university.
 
 ### The login page keeps looping back to itself.
 
