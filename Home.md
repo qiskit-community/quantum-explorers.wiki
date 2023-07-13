@@ -47,6 +47,12 @@ Please make sure you have an IBMid and are logging in with the IBMid option i.e.
 
 Please make sure you have an IBMid and are logging in with the IBMid option i.e., not using the Single Sign-on from Google account, GitHub account, etc.)
 
+### My IBMid account has been disabled!
+
+One reason your IBMid may be automatically disabled is that your email address doesn't match your affiliation. Try creating a new IBMid with an email address associated with your affiliation. Eg. university email address if you are affiliated with a university.
+
+In order to request your account to be reviewed and enabled, please fill [the IBM Quantum appeal form](https://airtable.com/shrSlrmHASV8wkVZY), following the directions provided there carefully. *After* you've submitted that form, please submit this second [Quantum Explorers specific form](https://airtable.com/shrMOdRenTq5b0I8w), which the Quantum Explorers team has access to, and we will do our best to expedite the appeal process. 
+
 ## My country is not allowed to register for Quantum Explorers. Can I still participate?
 
 Yes, to an extent. You can use the openly available study materials to learn, such as the notebooks in this Github, and the [Captain - Quantum Computing and Qiskit 101 syllabus](https://learn.qiskit.org/syllabus/SFH-RXE). You cannot, however, earn a badge or access the badge notebooks.
