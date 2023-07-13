@@ -41,7 +41,7 @@ Please try the following to troubleshoot login issues:
 
 ### The login page keeps looping back to itself.
 
-Please make sure you have an IBMid and are logging in with the IBMid option i.e., not using the Single Sign-on from Google account, GitHub account, etc.)
+Please make sure you have an IBMid and are logging in with the IBMid option i.e., not using the Single Sign-on from Google account, GitHub account, etc.
 
 ### I encountered the error: Login with some authorized provider required.
 
