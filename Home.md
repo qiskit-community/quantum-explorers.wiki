@@ -17,7 +17,9 @@ Register on the [Quantum Explorers portal](https://challenges.quantum-computing.
 
 **Important:** use the IBMid option, not Google, LinkedIn, etc.
 
-Soon after you've registered, you'll get an email from IBM Quantum with the subject ``You have been added to a new project in IBM Quantum,`` which means you've been granted access to the Quantum Explorers portal. Note: it may take some time for that email to be generated and sent to you.
+Soon after you've registered, you'll get an email from IBM Quantum with the subject ``You have been added to a new project in IBM Quantum,`` which means you've been granted access to the Quantum Explorers portal. 
+
+Note: it may take some time for that email to be generated. There is no other registration acknowledgement email.
 
 Once you receive that email, please return to the portal and begin your journey. All important links such as the invite to the Discord server, the Attendee Guide, and the message from Space Command are provided in the side panel, shown in red.
 
