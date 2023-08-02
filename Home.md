@@ -41,9 +41,11 @@ Please try the following to troubleshoot login issues:
 - Try different browsers, and use desktop not mobile. Avoid using Safari. 
 - Where possible, create an IBMid with an email address associated with your affiliation. Eg. university email address if you are affiliated with a university.
 
+If none of the above seems to work, please open a support ticket by submitting [this form](https://airtable.com/shrlR3byjlEKY283S).
+
 ### The login page keeps looping back to itself.
 
-Please make sure you have an IBMid and are logging in with the IBMid option i.e., not using the Single Sign-on from Google account, GitHub account, etc.
+Please make sure you have an IBMid and are logging in with the IBMid option i.e., not using the Single Sign-on from Google account, GitHub account, etc. If the problem persists, please open a support ticket by submitting [this form](https://airtable.com/shrlR3byjlEKY283S).
 
 ### I encountered the error: Login with some authorized provider required.
 
@@ -53,7 +55,7 @@ Please make sure you have an IBMid and are logging in with the IBMid option i.e.
 
 One reason your IBMid may be automatically disabled is that your email address doesn't match your affiliation. Try creating a new IBMid with an email address associated with your affiliation. Eg. university email address if you are affiliated with a university.
 
-In order to request your account to be reviewed and enabled, please fill the IBM Quantum appeal form (link will be available on the sign in page if your account has been disabled), following the directions provided there carefully. *After* you've submitted that form, please submit this second [Quantum Explorers specific form](https://airtable.com/shrMOdRenTq5b0I8w), which the Quantum Explorers team has access to, and we will do our best to expedite the appeal process. 
+In order to request your account to be reviewed and enabled, please fill the IBM Quantum appeal form (link will be available on the sign in page if your account has been disabled), following the directions provided there carefully. *After* you've submitted that form, please open a Quantum Explorers specific support ticket by submitting [this form](https://airtable.com/shrlR3byjlEKY283S), which the Quantum Explorers team has access to, and we will do our best to expedite the appeal process. 
 
 ## My country is not allowed to register for Quantum Explorers. Can I still participate?
 
